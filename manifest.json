@@ -1,0 +1,30 @@
+{
+  "name": "موسوعة الكنز ثانية بكالوريا",
+  "short_name": "موسوعة الكنز ثانية بكالوريا",
+  "description": "منصة مراجعة مادة التاريخ للصف الأول بكالوريا - أ/ إسلام سعود",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1E1B4B",
+  "background_color": "#F4F7FC",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
