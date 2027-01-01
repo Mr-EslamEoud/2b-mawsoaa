@@ -4,7 +4,7 @@
   "description": "منصة مراجعة مادة التاريخ للصف الثاني بكالوريا - أ/ إسلام سعود",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "theme_color": "#1E1B4B",
   "background_color": "#F4F7FC",
   "icons": [
